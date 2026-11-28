@@ -28,6 +28,7 @@
   <img src="https://img.shields.io/badge/BONE_PRIORITY-7C4DFF?style=for-the-badge">
   <img src="https://img.shields.io/badge/PROFILES-FF00D4?style=for-the-badge">
 </p>
+<img width="1280" height="678" alt="image" src="https://github.com/user-attachments/assets/9de92ce3-a05c-4e98-9ed2-5c7413b4bb3f" />
 
 <h2 align="center">✦ AIM YOU CAN TUNE ✦</h2>
 
